@@ -1,4 +1,4 @@
-# Mrmaba TM — Portfolio Site (az51blog.github.io)
+# Mrmaba TM — Portfolio Site (mrmaba.github.io)
 
 موقع بورتفوليو عربي RTL داكن، ملف واحد `index.html` (CSS/JS داخلي، من غير أي CDN خارجي) + مجلد `assets/` لصور وأيقونات التطبيقات.
 
@@ -10,11 +10,11 @@
 
 ## روابط التحميل
 أزرار التحميل بتشير إلى GitHub Release بوسم `v1.0` في ريبو الموقع العام:
-`https://github.com/az51blog/az51blog.github.io/releases/download/v1.0/<file>`
+`https://github.com/Mrmaba/mrmaba.github.io/releases/download/v1.0/<file>`
 الملفات النهائية بيترفعوا يدويًا في الـRelease ده.
 
 ## الصور
 الأيقونات مستخرجة من مشاريع التطبيقات (PNG جاهزة أو Vector Drawable اتحوّلت لـSVG)، وصور الألعاب من معايناتها. كل الصور في `assets/`.
 
 ## النشر
-انسخ محتويات المجلد ده لجذر ريبو `az51blog.github.io` بعد ربط روابط التحميل.
+انسخ محتويات المجلد ده لجذر ريبو `mrmaba.github.io` بعد ربط روابط التحميل.
