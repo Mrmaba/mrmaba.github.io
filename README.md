@@ -1,11 +1,20 @@
-# az51blog.github.io
+# Mrmaba TM — Portfolio Site (az51blog.github.io)
 
-Personal site for Mahmoud Elsayed: the apps he builds, one line each, with links.
+موقع بورتفوليو عربي RTL داكن، ملف واحد `index.html` (CSS/JS داخلي، من غير أي CDN خارجي) + مجلد `assets/` لصور وأيقونات التطبيقات.
 
-Static single page. No build step, no dependencies. Arabic-first (RTL) with an English toggle.
+## المحتوى
+- 10 تطبيقات جاهزًا: وارد، بوصلة، NovaShield، Clipboardy + PC، LinkBypasser، Linqo، كاشف، AppBox، منظف الهاتف الذكي، جبهة الحديقة.
+- Mrmaba TV: تشويقة فقط (صورة وبيانات ومميزات و«قريبًا») — من غير أي رابط تحميل أو مشروع.
+- قسم «مشاريع قادمة»، وفلاتر تصنيف، ونافذة تفاصيل لكل تطبيق.
+- كل كارت وتفاصيل فيها: صورة، مواصفات (منصة/إصدار/build/حجم)، مميزات بالعربية، و«Devolped with 💕 by Mrmaba TM.» وaz51blog@gmail.com.
 
-## Publish (GitHub Pages)
+## روابط التحميل
+أزرار التحميل بتشير إلى GitHub Release بوسم `v1.0` في ريبو الموقع العام:
+`https://github.com/az51blog/az51blog.github.io/releases/download/v1.0/<file>`
+الملفات النهائية بيترفعوا يدويًا في الـRelease ده.
 
-Settings -> Pages -> Source: Deploy from a branch -> Branch: `main`, folder `/ (root)`.
+## الصور
+الأيقونات مستخرجة من مشاريع التطبيقات (PNG جاهزة أو Vector Drawable اتحوّلت لـSVG)، وصور الألعاب من معايناتها. كل الصور في `assets/`.
 
-Site URL: https://az51blog.github.io/
+## النشر
+انسخ محتويات المجلد ده لجذر ريبو `az51blog.github.io` بعد ربط روابط التحميل.
