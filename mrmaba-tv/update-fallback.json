@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 89,
+  "versionCode": 90,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build89.apk&dl=1",
-  "apkSha256": "6b5562be5f7f7459feb577fcb296866bb70f45f6b715cd05b62a34962b3bb9dd",
-  "notes": "مصدر APK احتياطي مباشر مستقل عن Dropbox: لو Dropbox وقف، التطبيق ينزّل التحديث من المرآة تلقائيًا مع فحص البصمة والتوقيع.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build90.apk&dl=1",
+  "apkSha256": "e72a7e96609e0f05154bf919406d53035ff61b9c2c6c90c53cb67ee577a0c0d6",
+  "notes": "إصلاح تنقّل الريموت في فحص الخوادم وقائمة السيرفرات: اختيار «تفعيل» و«إعادة فحص» والنجمة والحذف، عدد مفضلة صحيح، والضغط على سيرفر يفتح تفاصيله للتعديل والتفعيل والحذف.",
   "mandatory": false,
-  "sequence": 2,
-  "issuedAt": 1798282392068,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=17CMg5J3-16pFCLYvRwBH2HsaPYkF3gAj&export=download&confirm=t",
-  "signature": "MEQCIGLhdSVKSBraCGXok69j9mcBsIutiECav2RROVGohlyyAiBVo50tPoK4ACEFRo8w2uTHku70F5IEmTzl4Y10r0F1YQ=="
+  "sequence": 3,
+  "issuedAt": 1798311705928,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1qGhGXugIxC1MkMIFhjyFTaeoAA8jmBTX&export=download&confirm=t",
+  "signature": "MEYCIQDRnXhEeTaBsbUkg/fuWTAzioJm//1RHhbLuTOpSbxePgIhAOb50MrrQd2cIG/z9IpeSex8YTKRwlKBCFmr1NJUfR/O"
 }
