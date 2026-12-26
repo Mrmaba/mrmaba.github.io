@@ -1,12 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 88,
+  "versionCode": 89,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build88.apk&dl=1",
-  "apkSha256": "87155fae8206751f111d71dee8c45d97c9eb8568fb3c64fd615b00c894d5815f",
-  "notes": "مصدر تحديث احتياطي مستقل: التطبيق يقدر يوصل للتحديث حتى لو سيرفر الحسابات واقف، والتحديثات البسيطة تفضل اختيارية.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build89.apk&dl=1",
+  "apkSha256": "6b5562be5f7f7459feb577fcb296866bb70f45f6b715cd05b62a34962b3bb9dd",
+  "notes": "مصدر APK احتياطي مباشر مستقل عن Dropbox: لو Dropbox وقف، التطبيق ينزّل التحديث من المرآة تلقائيًا مع فحص البصمة والتوقيع.",
   "mandatory": false,
-  "sequence": 1,
-  "issuedAt": 1798280997542,
-  "signature": "MEYCIQD8yQpIT8/ann6hd0+dK4HPfYvMPk3sM2OoKXNPlrnC0AIhAJgFRw7QMnfZPp2d/c03Fbs3gjGYt3lDed16DuCagKtX"
+  "sequence": 2,
+  "issuedAt": 1798282392068,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=17CMg5J3-16pFCLYvRwBH2HsaPYkF3gAj&export=download&confirm=t",
+  "signature": "MEQCIGLhdSVKSBraCGXok69j9mcBsIutiECav2RROVGohlyyAiBVo50tPoK4ACEFRo8w2uTHku70F5IEmTzl4Y10r0F1YQ=="
 }
