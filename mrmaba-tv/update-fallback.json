@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 90,
+  "versionCode": 91,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build90.apk&dl=1",
-  "apkSha256": "e72a7e96609e0f05154bf919406d53035ff61b9c2c6c90c53cb67ee577a0c0d6",
-  "notes": "إصلاح تنقّل الريموت في فحص الخوادم وقائمة السيرفرات: اختيار «تفعيل» و«إعادة فحص» والنجمة والحذف، عدد مفضلة صحيح، والضغط على سيرفر يفتح تفاصيله للتعديل والتفعيل والحذف.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build91.apk&dl=1",
+  "apkSha256": "05c8abc414c88cd4e14fe822bcd7a2a1aa622aa9072bc7682e3118dac90ce0a2",
+  "notes": "إعادة تصميم أزرار تفاصيل السيرفر السفلية بشكل متناسق وحديث: حفظ وتفعيل ومفضلة وحذف في شبكة موحدة، فوكس ريموت واضح ومقروء حسب الثيم.",
   "mandatory": false,
-  "sequence": 3,
-  "issuedAt": 1798311705928,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1qGhGXugIxC1MkMIFhjyFTaeoAA8jmBTX&export=download&confirm=t",
-  "signature": "MEYCIQDRnXhEeTaBsbUkg/fuWTAzioJm//1RHhbLuTOpSbxePgIhAOb50MrrQd2cIG/z9IpeSex8YTKRwlKBCFmr1NJUfR/O"
+  "sequence": 4,
+  "issuedAt": 1798357164113,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1lE2qEd9jxZiClq4WSo16tSL3WcltB8Zs&export=download&confirm=t",
+  "signature": "MEUCIEmXOaph1Dan2wsYhTo+hlMl3Xszc+gd+mu3m7qTKje+AiEA2OEHlDXMn/11ohypKsi31KbQULa5uNQUympV09Y9rxg="
 }
