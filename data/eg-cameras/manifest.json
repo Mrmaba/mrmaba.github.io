@@ -1,0 +1,24 @@
+{
+ "data_version": 1,
+ "generated_at": "2026-12-30T07:35:11Z",
+ "fetched": "2026-12-30",
+ "osm_base": "2026-12-30T07:33:19Z",
+ "count": 664,
+ "file": "cameras.json",
+ "sha256": "067ac295ad8bfd1b90f46122a3b7b886d1eb2e2e1bbbe7f8056526b84873cf73",
+ "content_sha256": "122eaab752f5ab6c8f276a6e1a1d82c7ad7ed086e0cd217bda61b7509f7ed53a",
+ "stats": {
+  "declared": 52,
+  "inferred_high": 607,
+  "inferred_low": 4,
+  "no_direction": 1,
+  "trust_high": 638,
+  "trust_medium": 19,
+  "trust_low": 7,
+  "with_maxspeed": 660,
+  "declared_crosscheck_agree": 51,
+  "declared_crosscheck_opposite": 2,
+  "declared_crosscheck_unchecked": 1
+ },
+ "source": "OpenStreetMap contributors (ODbL)"
+}
