@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 95,
+  "versionCode": 96,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build95.apk&dl=1",
-  "apkSha256": "9b02afad1fd61fffcf76c2d9c0de63f5d70598cf8830b07287a2ee340aae2bd0",
-  "notes": "رجوع صور البروفايلات لحجمها الكبير السابق وزر إضافة مستخدم بنفس المقاس، مع تمرير أفقي عند زيادة العدد وبقاء أزرار السحابة والتعديل ثابتة أسفل الشاشة، والحفاظ على حد 10 بروفايلات.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build96.apk&dl=1",
+  "apkSha256": "934d58e7a6963634ebdd5388eb708c5ec86d79404fa1987ae612d2d6194c285d",
+  "notes": "إصلاح اتجاه حركة الريموت داخل نافذة الترجمة على التلفاز: اليمين يمين والشمال شمال في التبويبات وأزرار الترجمة الخارجية، مع بقاء القوائم والتنقل لأعلى وأسفل كما هو.",
   "mandatory": false,
-  "sequence": 8,
-  "issuedAt": 1798890456801,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1-UWGk46TdlgrzCTSbZvP09g06I2bfL3M&export=download&confirm=t",
-  "signature": "MEQCIEC4IxioR0gWuZIHZBQ21bkJHAqsbMWMRtbErtR7gMmuAiBK+0v3Y3fxeoKmhCv+fOw7tnaG8LgBFOmS3/OnxeK12Q=="
+  "sequence": 9,
+  "issuedAt": 1798893917437,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1T9GPdLm0ame5dSfvum9Eu1FC2hdQSGpu&export=download&confirm=t",
+  "signature": "MEYCIQCERhBcwZfDkDIElSZLoxcDMjWAEiu1iC5mWbuvielwDwIhANZpvVGG9Dg90HWwX4UrGk+VF9gXFTIfYYSMrU/I6UHD"
 }
