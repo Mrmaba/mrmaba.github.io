@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 91,
+  "versionCode": 92,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build91.apk&dl=1",
-  "apkSha256": "05c8abc414c88cd4e14fe822bcd7a2a1aa622aa9072bc7682e3118dac90ce0a2",
-  "notes": "إعادة تصميم أزرار تفاصيل السيرفر السفلية بشكل متناسق وحديث: حفظ وتفعيل ومفضلة وحذف في شبكة موحدة، فوكس ريموت واضح ومقروء حسب الثيم.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build92.apk&dl=1",
+  "apkSha256": "345fd6b8638062fd34cd4bbd232247251e65d6a9625b36f0c5bd1de103a67b8c",
+  "notes": "إصلاح ترجمة البث المباشر: قنوات البث لا تبحث عن ترجمة خارجية ولا ترث ترجمة آخر فيلم أو مسلسل، والترجمة الخارجية للأفلام والمسلسلات فقط.",
   "mandatory": false,
-  "sequence": 4,
-  "issuedAt": 1798357164113,
+  "sequence": 5,
+  "issuedAt": 1798881850994,
   "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1lE2qEd9jxZiClq4WSo16tSL3WcltB8Zs&export=download&confirm=t",
-  "signature": "MEUCIEmXOaph1Dan2wsYhTo+hlMl3Xszc+gd+mu3m7qTKje+AiEA2OEHlDXMn/11ohypKsi31KbQULa5uNQUympV09Y9rxg="
+  "signature": "MEUCICkHyCzYjlpmAJ51L5zW94w3aeOcuoFrQ7ULPbVT4nlvAiEAr+gZSowTMbBf7U3obcH4K47ms41tqd5UGOl7/haHoSc="
 }
