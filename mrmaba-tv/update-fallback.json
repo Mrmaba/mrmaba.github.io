@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 96,
+  "versionCode": 97,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build96.apk&dl=1",
-  "apkSha256": "934d58e7a6963634ebdd5388eb708c5ec86d79404fa1987ae612d2d6194c285d",
-  "notes": "إصلاح اتجاه حركة الريموت داخل نافذة الترجمة على التلفاز: اليمين يمين والشمال شمال في التبويبات وأزرار الترجمة الخارجية، مع بقاء القوائم والتنقل لأعلى وأسفل كما هو.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build97.apk&dl=1",
+  "apkSha256": "be0658334caf6cee284fca281f1e361578746ae43251315adcf1992aa2b60ef3",
+  "notes": "إعادة تصميم نافذة الترجمة بشكل أنظف: أيقونات واضحة للتبويبات وأزرار الإيقاف وإعادة البحث والبحث اليدوي، وصفوف ترجمة أوسع من غير أزرار إضافية أمام كل ترجمة؛ الضغط على الترجمة نفسها يحمّلها ويختارها، مع بقاء أزرار الذكاء الاصطناعي واتجاه الريموت الصحيح.",
   "mandatory": false,
-  "sequence": 9,
-  "issuedAt": 1798893917437,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1T9GPdLm0ame5dSfvum9Eu1FC2hdQSGpu&export=download&confirm=t",
-  "signature": "MEYCIQCERhBcwZfDkDIElSZLoxcDMjWAEiu1iC5mWbuvielwDwIhANZpvVGG9Dg90HWwX4UrGk+VF9gXFTIfYYSMrU/I6UHD"
+  "sequence": 10,
+  "issuedAt": 1798914744364,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1UtqsicnXD_9ae8MFYfuI-MaR2hQXdqYd&export=download&confirm=t",
+  "signature": "MEYCIQDMjBYEXktIIVfCMbtd19YUg3nUvI3ra8b+wYNkdtIpbQIhANATkn38kc4/UizrfkN1vLm1+Y9POqdi4PKlbdToH59K"
 }
