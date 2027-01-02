@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 97,
+  "versionCode": 98,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build97.apk&dl=1",
-  "apkSha256": "be0658334caf6cee284fca281f1e361578746ae43251315adcf1992aa2b60ef3",
-  "notes": "إعادة تصميم نافذة الترجمة بشكل أنظف: أيقونات واضحة للتبويبات وأزرار الإيقاف وإعادة البحث والبحث اليدوي، وصفوف ترجمة أوسع من غير أزرار إضافية أمام كل ترجمة؛ الضغط على الترجمة نفسها يحمّلها ويختارها، مع بقاء أزرار الذكاء الاصطناعي واتجاه الريموت الصحيح.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build98.apk&dl=1",
+  "apkSha256": "17370b4c211e19332f9b8b2f66971efb1e9e7a8d6d01f9a6aa97732d531c3f8b",
+  "notes": "إعادة تصميم نوافذ المشغل بنظام جانبي مدمج ومتناسق: نافذة الترجمة بأعمدة جانبية للتبويبات والإجراءات والذكاء الاصطناعي وقائمة أوسع، وتطبيق نفس النظام على الصوت والحلقات والبحث اليدوي وضبط التوقيت والخطأ والاستكمال ونوافذ الذكاء الاصطناعي، مع تنقل ريموت مكاني صحيح وتجاوب أفضل على الهاتف.",
   "mandatory": false,
-  "sequence": 10,
-  "issuedAt": 1798914744364,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1UtqsicnXD_9ae8MFYfuI-MaR2hQXdqYd&export=download&confirm=t",
-  "signature": "MEYCIQDMjBYEXktIIVfCMbtd19YUg3nUvI3ra8b+wYNkdtIpbQIhANATkn38kc4/UizrfkN1vLm1+Y9POqdi4PKlbdToH59K"
+  "sequence": 11,
+  "issuedAt": 1798916227937,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1B6f-QLUkhCNwpoh8MGe2H9pQP3khqbkz&export=download&confirm=t",
+  "signature": "MEUCIQCviw1q/H4ECJWFcmsel6HVCLC9m5Pm+In74fvo7n+20QIgS6u8S6i7vnXkve4LfuptCecCPO3uP1mpcaFUlKHLQ4c="
 }
