@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 94,
+  "versionCode": 95,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build94.apk&dl=1",
-  "apkSha256": "3c2985dc22c59ac7f69166ecc3a1a8a254b440140c6c3515062ec7ae4845ba3d",
-  "notes": "رجوع شاشة البروفايلات لشكلها الأصلي: البروفايلات وإضافة مستخدم في صف واحد وبنفس المقاس، وأزرار السحابة والتعديل في المنتصف أسفل الشاشة، مع الحفاظ على حد 10 بروفايلات.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build95.apk&dl=1",
+  "apkSha256": "9b02afad1fd61fffcf76c2d9c0de63f5d70598cf8830b07287a2ee340aae2bd0",
+  "notes": "رجوع صور البروفايلات لحجمها الكبير السابق وزر إضافة مستخدم بنفس المقاس، مع تمرير أفقي عند زيادة العدد وبقاء أزرار السحابة والتعديل ثابتة أسفل الشاشة، والحفاظ على حد 10 بروفايلات.",
   "mandatory": false,
-  "sequence": 7,
-  "issuedAt": 1798889344934,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1_hewWGohs2x_BP0ZZipbYy4kf-Amuued&export=download&confirm=t",
-  "signature": "MEYCIQDxB8TLkbs9Os1TLyq8L3Wdf3movJiOpmI0mO4a/NUNvgIhAJFjBjWcFlQs+z38f37GUQLzNNBuXwmOTwP2AYqd14an"
+  "sequence": 8,
+  "issuedAt": 1798890456801,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1-UWGk46TdlgrzCTSbZvP09g06I2bfL3M&export=download&confirm=t",
+  "signature": "MEQCIEC4IxioR0gWuZIHZBQ21bkJHAqsbMWMRtbErtR7gMmuAiBK+0v3Y3fxeoKmhCv+fOw7tnaG8LgBFOmS3/OnxeK12Q=="
 }
