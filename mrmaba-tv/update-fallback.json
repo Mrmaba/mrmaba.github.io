@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 93,
+  "versionCode": 94,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build93.apk&dl=1",
-  "apkSha256": "f809ed0c75fc9e5bb2e1a82d2708c44da921eb8db6501c3d11c04bb789428651",
-  "notes": "زيادة حد البروفايلات إلى 10 مع الحفاظ على بروفايل المزامنة السادس، وإصلاح تداخل صور البروفايلات على الهاتف والتلفاز.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build94.apk&dl=1",
+  "apkSha256": "3c2985dc22c59ac7f69166ecc3a1a8a254b440140c6c3515062ec7ae4845ba3d",
+  "notes": "رجوع شاشة البروفايلات لشكلها الأصلي: البروفايلات وإضافة مستخدم في صف واحد وبنفس المقاس، وأزرار السحابة والتعديل في المنتصف أسفل الشاشة، مع الحفاظ على حد 10 بروفايلات.",
   "mandatory": false,
-  "sequence": 6,
-  "issuedAt": 1798886447998,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1FXvTrTp5nYROAzMRH6YcXxKySGQcIyj2&export=download&confirm=t",
-  "signature": "MEUCIQCNZCL5nGcO0HyawcUsQPdzATXM26/3NedIvC8iCsSxgQIgLRaEvl9y+3u76UonGOjxWIXdhUwuBnmLetMZDfcikOY="
+  "sequence": 7,
+  "issuedAt": 1798889344934,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1_hewWGohs2x_BP0ZZipbYy4kf-Amuued&export=download&confirm=t",
+  "signature": "MEYCIQDxB8TLkbs9Os1TLyq8L3Wdf3movJiOpmI0mO4a/NUNvgIhAJFjBjWcFlQs+z38f37GUQLzNNBuXwmOTwP2AYqd14an"
 }
