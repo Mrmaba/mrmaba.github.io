@@ -1,13 +1,13 @@
 {
   "app": "mrmaba-tv",
-  "versionCode": 92,
+  "versionCode": 93,
   "versionName": "3.6.7",
-  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build92.apk&dl=1",
-  "apkSha256": "345fd6b8638062fd34cd4bbd232247251e65d6a9625b36f0c5bd1de103a67b8c",
-  "notes": "إصلاح ترجمة البث المباشر: قنوات البث لا تبحث عن ترجمة خارجية ولا ترث ترجمة آخر فيلم أو مسلسل، والترجمة الخارجية للأفلام والمسلسلات فقط.",
+  "apkUrl": "https://www.dropbox.com/scl/fo/tj1qrtwq0un9gjwef7052/AGsvNbKQZTy7rVWYahRxEoA?rlkey=kkstup4sbsjfyvvvollww2saj&preview=Updates%2FMrmabaTV-build93.apk&dl=1",
+  "apkSha256": "f809ed0c75fc9e5bb2e1a82d2708c44da921eb8db6501c3d11c04bb789428651",
+  "notes": "زيادة حد البروفايلات إلى 10 مع الحفاظ على بروفايل المزامنة السادس، وإصلاح تداخل صور البروفايلات على الهاتف والتلفاز.",
   "mandatory": false,
-  "sequence": 5,
-  "issuedAt": 1798881850994,
-  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1lE2qEd9jxZiClq4WSo16tSL3WcltB8Zs&export=download&confirm=t",
-  "signature": "MEUCICkHyCzYjlpmAJ51L5zW94w3aeOcuoFrQ7ULPbVT4nlvAiEAr+gZSowTMbBf7U3obcH4K47ms41tqd5UGOl7/haHoSc="
+  "sequence": 6,
+  "issuedAt": 1798886447998,
+  "apkMirrorUrl": "https://drive.usercontent.google.com/download?id=1FXvTrTp5nYROAzMRH6YcXxKySGQcIyj2&export=download&confirm=t",
+  "signature": "MEUCIQCNZCL5nGcO0HyawcUsQPdzATXM26/3NedIvC8iCsSxgQIgLRaEvl9y+3u76UonGOjxWIXdhUwuBnmLetMZDfcikOY="
 }
